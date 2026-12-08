@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="description" content="Basavashree Cyber Cafe (Talikoti, Vijayapura, Karnataka) — Citizen e-Services, Exam Applications, Scholarships, Book Stall, Computer Training, QR Self-Print & Instant Resume Builder." />
+  <title>Basavashree Cyber Cafe — Talikoti, Karnataka</title>
+
+  <link rel="icon" type="image/jpeg" href="app/src/main/res/drawable/ic_app_logo_1796625928621.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700;800&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="web/styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="top-header">
+    <div class="top-header-inner">
+      <div class="brand-lockup" id="brand-home-trigger" role="button" tabindex="0" aria-label="Basavashree Cyber Cafe Home">
+        <div class="brand-logo-wrap">
+          <span class="brand-logo-glow" aria-hidden="true"></span>
+          <img
+            class="brand-logo-img"
+            src="app/src/main/res/drawable/ic_app_logo_1796625928621.jpg"
+            alt="Basavashree Cyber Cafe emblem"
+            onerror="this.style.display='none'"
+          />
+        </div>
+        <div class="brand-text">
+          <div class="brand-title" id="header-brand-title">Basavashree Cyber Cafe</div>
+          <div class="brand-subtitle">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="header-brand-sub">Talikoti • 8 AM – 10 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="pill-btn" id="btn-theme-toggle" type="button" aria-label="Switch theme between Pro Light and Pro Dark">
+          <span id="theme-toggle-icon" aria-hidden="true">☀️</span>
+          <span id="theme-toggle-label">Light</span>
+        </button>
+        <button class="pill-btn lang-btn" id="btn-lang-toggle" type="button" aria-label="Toggle language between English and Kannada">
+          <span aria-hidden="true">🌐</span>
+          <span id="lang-toggle-label">ಕನ್ನಡ</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Adaptive Layout Shell (Desktop Navigation Rail + Main View) -->
+  <div class="app-shell">
+    <nav class="nav-rail" aria-label="Primary Navigation">
+      <button class="nav-item active" data-nav="home" type="button">
+        <span class="nav-icon-pill">🏠</span>
+        <span class="nav-label">Home</span>
+      </button>
+      <button class="nav-item" data-nav="services" type="button">
+        <span class="nav-icon-pill">🗂️</span>
+        <span class="nav-label">Services</span>
+      </button>
+      <button class="nav-item" data-nav="resume" type="button">
+        <span class="nav-icon-pill">📄</span>
+        <span class="nav-label">Resume</span>
+      </button>
+      <button class="nav-item" data-nav="alerts" type="button">
+        <span class="nav-icon-pill">
+          📢
+          <span class="nav-badge js-urgent-badge">2</span>
+        </span>
+        <span class="nav-label">Alerts</span>
+      </button>
+      <button class="nav-item" data-nav="contact" type="button">
+        <span class="nav-icon-pill">📍</span>
+        <span class="nav-label">Visit</span>
+      </button>
+    </nav>
+
+    <main class="main-content" id="main-view" aria-live="polite"></main>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button class="nav-item active" data-nav="home" type="button">
+      <span class="nav-icon-pill">🏠</span>
+      <span class="nav-label">Home</span>
+    </button>
+    <button class="nav-item" data-nav="services" type="button">
+      <span class="nav-icon-pill">🗂️</span>
+      <span class="nav-label">Services</span>
+    </button>
+    <button class="nav-item" data-nav="resume" type="button">
+      <span class="nav-icon-pill">📄</span>
+      <span class="nav-label">Resume</span>
+    </button>
+    <button class="nav-item" data-nav="alerts" type="button">
+      <span class="nav-icon-pill">
+        📢
+        <span class="nav-badge js-urgent-badge">2</span>
+      </span>
+      <span class="nav-label">Alerts</span>
+    </button>
+    <button class="nav-item" data-nav="contact" type="button">
+      <span class="nav-icon-pill">📍</span>
+      <span class="nav-label">Visit</span>
+    </button>
+  </nav>
+
+  <!-- Floating AI Seva & Exam Assistant Action Button -->
+  <button class="ai-fab" id="ai-fab" type="button" aria-label="Open AI Seva and Exam Assistant" title="AI Seva & Exam Assistant">
+    <span style="font-size:1.5rem;">✨</span>
+  </button>
+
+  <!-- Interactive Document Checklist Modal -->
+  <div class="modal-backdrop" id="checklist-modal" role="dialog" aria-modal="true" aria-label="Service Document Checklist">
+    <div class="modal-dialog" id="checklist-modal-body"></div>
+  </div>
+
+  <!-- Shop Counter QR Poster Print Preview Modal -->
+  <div class="modal-backdrop" id="poster-modal" role="dialog" aria-modal="true" aria-label="Printable Shop QR Poster">
+    <div class="modal-dialog" style="max-width:760px;" id="poster-modal-body"></div>
+  </div>
+
+  <!-- Dedicated A4 Print Stage (Visible Only During Browser Print / Save as PDF) -->
+  <div id="print-stage" aria-hidden="true"></div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+  <script src="web/data.js"></script>
+  <script src="web/resume.js"></script>
+  <script src="web/app.js"></script>
+</body>
+</html>
