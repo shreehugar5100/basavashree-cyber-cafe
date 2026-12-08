@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Basavashree Cyber Cafe</string>
+    <string name="cd_app_logo">Basavashree Cyber Cafe emblem</string>
+    <string name="cd_hero_banner">Basavashree Cyber Cafe illustration</string>
+    <string name="cd_language_toggle">Toggle language between English and Kannada</string>
+    <string name="cd_whatsapp_action">Open WhatsApp chat with Basavashree Cyber Cafe</string>
+    <string name="cd_call_action">Call Basavashree Cyber Cafe</string>
+    <string name="cd_maps_action">Open Talikoti shop location in Google Maps</string>
+    <string name="cd_close_sheet">Close document checklist</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_theme_toggle">Switch app theme between Pro Light and Pro Dark</string>
+    <string name="cd_resume_photo">Uploaded profile photo for resume</string>
+    <string name="cd_resume_preview">Live A4 resume preview</string>
+    <string name="cd_remove_education">Remove qualification entry</string>
+    <string name="cd_shop_qr_code">Scannable QR code for Basavashree Cyber Cafe Self-Print portal</string>
+    <string name="cd_navigate_back">Go back</string>
+    <string name="cd_remove_file">Remove uploaded file</string>
+    <string name="cd_open_ai_assistant">Open AI Seva and Exam Assistant</string>
+    <string name="cd_ai_attach_image">Attach photo of notice or form for AI analysis</string>
+    <string name="cd_ai_send_message">Send message to AI Assistant</string>
+    <string name="cd_ai_clear_chat">Clear AI conversation</string>
+    <string name="cd_ai_attached_preview">Attached document preview</string>
+    <string name="cd_ai_remove_image">Remove attached image</string>
+    <string name="cd_copy_response">Copy AI response</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Basavashree Cyber Cafe",
+  "description": "Citizen e-services, exam applications, scholarships, competitive books, computer training, and printing hub in Talikoti, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
